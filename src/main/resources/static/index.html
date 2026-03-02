@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rocket Frontend</title>
+  <script src="https://unpkg.com/@angular/core@16.2.0/bundles/core.umd.js"></script>
+  <script src="https://unpkg.com/@angular/common@16.2.0/bundles/common.umd.js"></script>
+  <script src="https://unpkg.com/@angular/platform-browser@16.2.0/bundles/platform-browser.umd.js"></script>
+  <script src="https://unpkg.com/@angular/platform-browser-dynamic@16.2.0/bundles/platform-browser-dynamic.umd.js"></script>
+  <script>
+    (function () {
+      const {Component, NgModule} = ng.core;
+      const {BrowserModule} = ng.platformBrowser;
+      const {platformBrowserDynamic} = ng.platformBrowserDynamic;
+
+      @Component({
+        selector: 'app-root',
+        template: '<h1>Rockets</h1><ul><li *ngFor="let r of rockets">{{r.name}} ({{r.range}}/{{r.capacity}})</li></ul>'
+      })
+      class AppComponent {
+        constructor() { this.rockets = []; }
+        ngOnInit() {
+          fetch('/rockets').then(r => r.json()).then(data => this.rockets = data);
+        }
+      }
+
+      @NgModule({
+        imports: [BrowserModule],
+        declarations: [AppComponent],
+        bootstrap: [AppComponent]
+      })
+      class AppModule {}
+
+      platformBrowserDynamic().bootstrapModule(AppModule);
+    })();
+  </script>
+</head>
+<body>
+  <app-root>Loading...</app-root>
+</body>
+</html>
