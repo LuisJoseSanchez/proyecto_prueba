@@ -1,3 +1,12 @@
 com\example\demo\DemoApplication.class
+com\example\demo\rockets\RocketDataLoader.class
+com\example\demo\HelloController.class
+com\example\demo\rockets\RocketController.class
+com\example\demo\rockets\Rocket.class
+com\example\demo\rockets\RocketDataLoader$1.class
+com\example\demo\rockets\RocketRange.class
+com\example\demo\rockets\RocketDataLoader$2.class
+com\example\demo\rockets\RocketRequest.class
 com\example\demo\health\ApplicationHealthIndicator.class
 com\example\demo\api\ApiController.class
+com\example\demo\rockets\RocketService.class
