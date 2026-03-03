@@ -1,6 +1,9 @@
-# Demo Application
+# Aplicación de prueba
 
-A modern Spring Boot 3.2.0 REST API application running on **Java 21 LTS**.
+Curso de Herramientas IA para programación en Java.
+
+IES El Rincón
+Las Palmas de Gran Canaria
 
 ## 🚀 Quick Start
 
