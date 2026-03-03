@@ -19,6 +19,12 @@ public class RocketRequest {
     public RocketRequest() {
     }
 
+    public RocketRequest(String name, RocketRange range, int capacity) {
+        this.name = name;
+        this.range = range;
+        this.capacity = capacity;
+    }
+
     public String getName() {
         return name;
     }

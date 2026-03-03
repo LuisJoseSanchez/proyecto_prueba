@@ -13,15 +13,7 @@ public class RocketDataLoader implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        service.create(new RocketRequest() {{
-            setName("Falcon 1");
-            setRange(RocketRange.ORBITAL);
-            setCapacity(2);
-        }});
-        service.create(new RocketRequest() {{
-            setName("Starship");
-            setRange(RocketRange.MARS);
-            setCapacity(10);
-        }});
+        service.create(new RocketRequest("Falcon 1", RocketRange.ORBITAL, 2));
+        service.create(new RocketRequest("Starship", RocketRange.MARS, 10));
     }
 }
